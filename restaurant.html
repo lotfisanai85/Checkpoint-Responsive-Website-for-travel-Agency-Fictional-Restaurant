@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frederik Restaurant</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .hero {
+      background: url("https://images.unsplash.com/photo-1546069901-ba9599a7e63c") center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero-overlay {
+      background: rgba(0,0,0,0.6);
+      padding: 40px;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #212529;
+      color: white;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">Frederik</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-overlay">
+    <h1 class="display-4">Savourez l'Excellence</h1>
+    <p>Une expérience gastronomique inoubliable</p>
+    <a href="#" class="btn btn-warning btn-lg">Réserver maintenant</a>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="container py-5">
+  <h2 class="text-center mb-4">Notre Menu</h2>
+  <div class="row">
+
+    <div class="col-md-4 mb-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1555992336-03a23c4a8a0f" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Steak Premium</h5>
+          <p class="card-text">Bœuf grillé avec sauce maison.</p>
+          <span class="badge bg-success">25€</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Pizza Artisanale</h5>
+          <p class="card-text">Mozzarella fraîche et basilic.</p>
+          <span class="badge bg-success">18€</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Dessert Gourmet</h5>
+          <p class="card-text">Chocolat fondant maison.</p>
+          <span class="badge bg-success">12€</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="container py-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1" class="img-fluid rounded">
+    </div>
+    <div class="col-md-6">
+      <h2>À propos de nous</h2>
+      <p>Frederik est un restaurant moderne offrant une cuisine raffinée dans un cadre élégant. Nous utilisons des ingrédients frais et locaux pour garantir une qualité exceptionnelle.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="container py-5">
+  <h2 class="text-center mb-4">Contact</h2>
+  <form>
+    <div class="mb-3">
+      <input type="text" class="form-control" placeholder="Nom">
+    </div>
+    <div class="mb-3">
+      <input type="email" class="form-control" placeholder="Email">
+    </div>
+    <div class="mb-3">
+      <textarea class="form-control" rows="4" placeholder="Message"></textarea>
+    </div>
+    <button class="btn btn-primary">Envoyer</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center">
+  <p>© 2026 Frederik Restaurant</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
